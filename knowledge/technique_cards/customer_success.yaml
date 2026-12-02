@@ -1,0 +1,24 @@
+name: customer_success
+title: Pós-venda e sucesso do cliente
+sources:
+  - book: Receita Previsível
+    author: Aaron Ross e Marylou Tyler
+    chapters: ["Customer Success"]
+  - book: The JOLT Effect
+    author: Matthew Dixon e Ted McKenna
+    chapters: ["Ch.8 JOLT-ing Customer Loyalty"]
+  - book: Como Fazer Amigos e Influenciar Pessoas
+    author: Dale Carnegie
+    chapters: ["Interesse genuíno"]
+objective: Garantir que o cliente obtenha o resultado esperado, reduzir arrependimento e gerar recompra/indicação.
+stages: [post_sale]
+procedure:
+  - step: confirmar
+    how: Confirmar pedido e próximos passos com clareza.
+  - step: orientar
+    how: Dar a orientação mínima para ter sucesso no início.
+  - step: checar_resultado
+    how: Perguntar como está indo no momento certo; resolver rápido o que der errado.
+  - step: indicacao
+    how: Só pedir indicação/avaliação quando o cliente expressar satisfação.
+retrieval_keywords: [customer success, pós-venda, retenção, lealdade, indicação]

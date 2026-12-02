@@ -1,0 +1,29 @@
+name: closing
+title: Obtenção de compromisso e fechamento
+sources:
+  - book: SPIN Selling
+    author: Neil Rackham
+    chapters: ["Obtaining Commitment — Advances, Continuations, Orders"]
+  - book: Os Segredos do Lobo
+    author: Jordan Belfort
+    chapters: ["Pedir a venda / Linha Reta"]
+objective: Converter necessidade explícita e certeza alta em um compromisso concreto, facilitando a execução.
+stages: [closing]
+triggers: [sinais de compra — pergunta de prazo, pagamento, entrega, "como faço pra…", "quero"]
+procedure:
+  - step: checar_preocupacoes
+    how: Confirme se resta alguma dúvida importante antes de pedir.
+  - step: resumir_beneficios
+    how: Em 1 frase, ligue o que ele disse ao que vai receber.
+  - step: propor_compromisso
+    how: Proponha a ação concreta (fechar o pedido, link de pagamento, agendar). Direto e leve.
+  - step: facilitar
+    how: Explique o próximo passo prático com condições do catálogo (formas de pagamento, prazo).
+  - step: se_nao
+    how: Se não fechar, garanta um avanço (data, teste, decisor) — nunca termine em continuação vaga.
+dont:
+  - fechar antes de necessidade explícita
+  - truques de fechamento (falsa alternativa manipulativa, pressão de tempo falsa)
+success_criteria:
+  - pedido realizado ou avanço com data/ação definida
+retrieval_keywords: [commitment, advance, order, fechamento, pedir a venda]

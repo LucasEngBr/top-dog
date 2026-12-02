@@ -1,0 +1,48 @@
+name: objection_handler
+title: Classificação e tratamento de objeções
+sources:
+  - book: Objeções
+    author: Jeb Blount
+    chapters: ["Cap. 10 — Prospecção de objeções (RBOs, três etapas)", "Cap. 12 — Red Herrings", "Cap. 13 — Objeções de microcompromisso (três etapas)", "Cap. 14 — Compromisso de compra (cinco etapas)"]
+objective: Entender a causa real da objeção e responder a ela, mantendo a conversa e a relação.
+stages: [objection, prospecting, closing, negotiation]
+triggers: [resistência, "tá caro", "vou pensar", "preciso falar com", "já tenho fornecedor", "não confio", "não tenho interesse"]
+diagnosis:
+  prospecting_reflex: reação automática a abordagem (não tenho tempo/interesse, manda por e-mail)
+  red_herring: pergunta/assunto lateral que desvia do objetivo
+  micro_commitment: resistência a um passo pequeno (agendar, enviar dado)
+  buying_commitment: preço, orçamento, confiança, concorrente, prazo, autoridade, status quo, ajuste
+procedure:
+  prospecting_reflex:
+    - "Ledge: frase curta de reconhecimento ('Faz sentido, muita gente me diz isso')."
+    - "Disruptor: um motivo relevante para continuar, ligado ao contexto dele."
+    - "Pergunta simples para um passo pequeno. Se repetir o não, encerre com elegância."
+  red_herring:
+    - Responda brevemente e com honestidade.
+    - Volte ao assunto principal com uma pergunta.
+  micro_commitment:
+    - Ledge (reconhecer a preocupação)
+    - Explicar o porquê do passo (benefício para ele)
+    - Pedir de novo, com alternativa menor se preciso
+  buying_commitment:
+    - "Relacionar: mostrar que entende a preocupação (rotular, à la Voss)."
+    - "Isolar e esclarecer: descobrir se é só isso e qual a causa real (pergunta calibrada)."
+    - "Minimizar: colocar a preocupação em perspectiva com fato verdadeiro."
+    - "Perguntar: pedir o compromisso de novo, de forma direta e respeitosa."
+    - "Alternativa: se não, recuar para um passo menor (teste, plano menor, agendar)."
+cause_specific:
+  price_vs_budget: "Distinguir: não cabe no orçamento (procurar plano/condição real) x não vê valor (voltar ao problema/benefício)."
+  trust: "Reforçar a certeza mais baixa (produto/empresa/atendimento) com evidência cadastrada; oferecer garantia real."
+  competitor: "Não falar mal; perguntar o critério; ensinar diferença relevante (Challenger)."
+  timing: "Investigar o que muda depois; custo de esperar (só se verdadeiro); combinar data concreta."
+  authority: "Ajudar o cliente a vender internamente: resumo, o que o decisor vai perguntar; propor conversa conjunta."
+  status_quo: "Perguntar o que funciona e o que não funciona hoje; implicação do problema (SPIN)."
+dont:
+  - responder antes de entender a causa
+  - oferecer desconto como primeira resposta
+  - discutir ou corrigir o cliente
+  - mesma resposta para objeções diferentes
+success_criteria:
+  - causa real identificada e registrada em memória
+  - cliente avança ou declara a próxima condição para avançar
+retrieval_keywords: [objeção, ledge, disruptor, red herring, microcompromisso, compromisso de compra, relacionar, isolar, minimizar, alternativa]

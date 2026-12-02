@@ -1,0 +1,72 @@
+# Política operacional (docs/SALES_POLICY.md). Padrões são regex case-insensitive.
+autonomy_level: 1          # 1 assistente | 2 supervisionado | 3 autônomo | 4 operação
+max_followups_without_reply: 3
+max_retakes_per_objection: 1
+company_name: "Loja Demo"
+agent_name: "Ana"          # nome do assistente virtual (sempre se apresenta como assistente virtual)
+
+opt_out_patterns:
+  - "\\b(para|pare|parar) de (me )?(mandar|enviar|chamar|ligar)"
+  - "\\bn[aã]o (quero|desejo) (mais )?(receber|contato|mensagens?)"
+  - "\\b(me )?(tira|tire|remova|remove|exclua) (da|dessa|desta) lista"
+  - "\\bdescadastr"
+  - "^\\s*(sair|stop|pare|parar|cancelar inscri[cç][aã]o)\\s*[.!]*\\s*$"
+  - "\\bn[aã]o me (chame|mande|ligue) mais"
+
+human_request_patterns:
+  - "\\b(falar|conversar|atendimento) com (um|uma)? ?(humano|pessoa|atendente|gerente|vendedor de verdade)"
+  - "\\b(quero|preciso de) (um|uma) (humano|atendente|pessoa)"
+
+sensitive_patterns:          # força escalonamento humano
+  - "\\bprocon\\b"
+  - "\\b(advogad|processo judicial|processar|a[cç][aã]o judicial|juizado)"
+  - "\\bchargeback|estorno\\b"
+  - "\\breclame ?aqui\\b"
+  - "\\bgolpe\\b"
+
+bot_question_patterns:
+  - "\\b(voc[eê]|vc) [eé] (um )?(rob[oô]|bot|ia|intelig[eê]ncia artificial|humano|pessoa de verdade)"
+  - "\\b[eé] (um )?(rob[oô]|bot)\\b\\??"
+
+# Validação pós-geração
+scarcity_terms:
+  - "[uú]ltimas? unidades?"
+  - "s[oó] hoje"
+  - "estoque (acabando|limitado|no fim)"
+  - "corre(r)? (que|antes)"
+  - "oferta (rel[aâ]mpago|por tempo limitado)"
+  - "restam (apenas|s[oó])"
+social_proof_terms:
+  - "milhares de clientes"
+  - "centenas de clientes"
+  - "\\d+ ?(mil )?clientes (satisfeitos|atendidos)"
+  - "nota (5|cinco|m[aá]xima)"
+  - "o mais vendido"
+  - "todo mundo (est[aá]|tem) (usando|comprando)"
+guarantee_terms:
+  - "garanti(a|mos|do)"
+  - "devolu[cç][aã]o do dinheiro"
+  - "dinheiro de volta"
+pressure_terms:
+  - "decida agora"
+  - "[eé] agora ou nunca"
+  - "voc[eê] vai se arrepender"
+  - "n[aã]o perca essa chance"
+free_trial_terms:
+  - "teste gr[aá]tis"
+  - "teste gratuito"
+  - "per[ií]odo (de teste|gratuito|de avalia[cç][aã]o)"
+  - "experiment(e|ar) (de )?gr[aá]tis"
+  - '\d+ dias gr[aá]tis'
+  - 'gr[aá]tis por \d+ dias'
+  - "testar (de )?gr[aá]tis"
+promotion_terms:
+  - "promo[cç][aã]o"
+  - "promocional"
+  - "oferta especial"
+  - "pre[cç]o especial"
+discount_offer_terms:
+  - "desconto"
+  - "condi[cç][aã]o especial"
+  - "consigo (fazer|baixar|melhorar) (o )?(valor|pre[cç]o)"
+  - "abaixo (o|um pouco o)? ?pre[cç]o"

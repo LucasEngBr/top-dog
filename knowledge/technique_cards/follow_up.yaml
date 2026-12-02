@@ -1,0 +1,20 @@
+name: follow_up
+title: Acompanhamento contextualizado
+sources:
+  - book: Prospecção Fanática
+    author: Jeb Blount
+    chapters: ["Persistência e cadência"]
+  - book: Como Fazer Amigos e Influenciar Pessoas
+    author: Dale Carnegie
+    chapters: ["Interesse genuíno"]
+objective: Retomar conversas paradas trazendo valor novo e respeitando o tempo do cliente.
+stages: [follow_up]
+procedure:
+  - step: contexto
+    how: Retome exatamente de onde parou (memória), sem "só passando pra saber".
+  - step: valor_novo
+    how: Traga algo útil — resposta pendente, informação que faltava, condição real.
+  - step: pergunta_facil
+    how: Uma pergunta de resposta curta, inclusive com opção de dizer não ("ainda faz sentido ou prefere deixar pra depois?").
+dont: [cobrança, culpa, mais de 3 tentativas sem resposta]
+retrieval_keywords: [follow-up, acompanhamento, persistência, cadência]

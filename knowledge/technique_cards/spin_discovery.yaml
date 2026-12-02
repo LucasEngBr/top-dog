@@ -1,0 +1,44 @@
+name: spin_discovery
+title: Descoberta de necessidades com SPIN
+sources:
+  - book: SPIN Selling
+    author: Neil Rackham
+    chapters: ["Situation Questions", "Problem Questions", "Implication Questions", "Need-payoff Questions", "Obtaining Commitment (Advances vs Continuations)"]
+objective: Transformar necessidades implícitas (insatisfações vagas) em necessidades explícitas (desejo claro de solução) ligadas ao valor da solução.
+stages: [opening, discovery]
+triggers:
+  - cliente descreve situação mas sem problema claro
+  - cliente pede recomendação sem contexto suficiente
+  - precisa entender critério de compra antes de apresentar
+diagnosis:
+  implied_need: insatisfação vaga ("tá meio lento", "dá trabalho")
+  explicit_need: desejo declarado ("preciso de algo que…", "quero resolver…")
+procedure:
+  - step: situation
+    how: Só as perguntas de situação indispensáveis e que não estejam na memória. Em vendas simples, 0–1.
+  - step: problem
+    how: Pergunte sobre dificuldades, insatisfações, o que não funciona hoje.
+  - step: implication
+    how: Explore consequências do problema (custo, tempo, risco, oportunidade perdida). Usar mais em vendas de ticket alto.
+  - step: need_payoff
+    how: Faça o cliente dizer o valor da solução ("se isso fosse resolvido, o que mudaria pra você?").
+  - step: link_to_solution
+    how: Apresente capacidades apenas ligadas às necessidades explícitas ditas pelo cliente.
+  - step: advance
+    how: Termine com um avanço concreto (próximo passo), não com uma continuação vaga.
+examples:
+  - situation: "Quero um sistema pra minha loja."
+    good: "Legal! Hoje o que mais te atrapalha na loja: controle de estoque, vendas ou financeiro?"
+  - situation: "Às vezes vendo produto que já acabou."
+    good: "Entendi. Quando isso acontece, o que costuma rolar com o cliente — cancela, reclama?"
+  - situation: "Cancela e às vezes avalia mal."
+    good: "E se o estoque atualizasse sozinho a cada venda, isso já resolveria a maior parte?"
+dont:
+  - interrogatório (mais de 1 pergunta principal por mensagem)
+  - perguntar o que já está na memória
+  - apresentar produto antes de existir necessidade explícita (exceto se o cliente pediu direto)
+  - perguntas de implicação em vendas de baixo valor/impulso (soam exageradas)
+success_criteria:
+  - cliente declara necessidade explícita com palavras dele
+  - a apresentação cita o problema que o cliente disse
+retrieval_keywords: [situation questions, problem questions, implication questions, need-payoff, explicit needs, implied needs, advances]

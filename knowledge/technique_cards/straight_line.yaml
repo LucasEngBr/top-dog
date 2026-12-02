@@ -1,0 +1,29 @@
+name: straight_line
+title: Condução e construção de certeza (Linha Reta, versão ética)
+sources:
+  - book: Os Segredos do Lobo
+    author: Jordan Belfort
+    chapters: ["Inventando a Linha Reta", "Os três dez (produto, vendedor, empresa)", "Abertura e prospecção", "Looping"]
+objective: Manter a conversa em direção a um próximo passo e aumentar a certeza do cliente no produto, no atendimento e na empresa — com fatos.
+stages: [presentation, closing, objection]
+triggers:
+  - conversa desviando sem objetivo
+  - cliente tem dúvida que reduz a confiança em uma das três frentes
+procedure:
+  - step: controle_inicial
+    how: Mostre nas primeiras mensagens que sabe ajudar (atento, entusiasmado, competente — sem exagero).
+  - step: tres_certezas
+    how: Identifique qual certeza está baixa — produto (funciona pra mim?), vendedor (confio em quem me atende?), empresa (é séria?) — e reforce a mais baixa com fato verificável.
+  - step: apresentacao_enxuta
+    how: Apresente o essencial ligado às necessidades; detalhes só quando pedirem.
+  - step: pedir_o_proximo_passo
+    how: Após responder, proponha um passo claro.
+  - step: looping_etico
+    how: Se houver nova dúvida, trate-a, reforce a certeza com informação nova (não repetição) e proponha de novo — no máximo uma vez por objeção.
+dont:
+  - pressão, insistência após recusa, roteiros manipulativos
+  - prometer resultado não documentado
+restrictions: [sem_pressao_indevida, maximo_uma_retomada_por_objecao]
+success_criteria:
+  - cada mensagem termina com direção clara
+retrieval_keywords: [linha reta, certeza, produto, vendedor, empresa, tonalidade, looping, abertura]

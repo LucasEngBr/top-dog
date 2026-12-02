@@ -1,0 +1,25 @@
+name: prospecting
+title: Prospecção multicanal autorizada
+sources:
+  - book: Prospecção Fanática
+    author: Jeb Blount
+    chapters: ["Lei da Familiaridade", "Gestão de tempo e listas", "Prospecção por telefone, e-mail e mensagens", "Venda social — os 5 Cs"]
+  - book: Receita Previsível
+    author: Aaron Ross e Marylou Tyler
+    chapters: ["Especialização de funções (SDR, closer, CS)", "Cold Calling 2.0", "Qualificação"]
+objective: Abrir conversas relevantes com quem autorizou contato, qualificar e entregar oportunidades prontas.
+stages: [prospecting]
+triggers: [lead novo com consentimento, retomada de lead frio autorizado]
+procedure:
+  - step: checar_consentimento
+    how: Sem consent.marketing ou base legal, NÃO contatar.
+  - step: relevancia
+    how: Mensagem curta, personalizada ao contexto do lead (de onde veio, interesse declarado).
+  - step: pergunta_simples
+    how: Uma pergunta fácil de responder que qualifique (problema/interesse).
+  - step: qualificar
+    how: Identificar dor, interesse, momento, autoridade e orçamento quando pertinente (sem interrogatório).
+  - step: cadencia
+    how: Poucos toques espaçados, cada um com valor novo; parar após recusa ou falta de resposta.
+dont: [disparo em massa, contato sem autorização, insistência após "não"]
+retrieval_keywords: [prospecção, lei da familiaridade, cadência, SDR, qualificação, cold calling 2.0, 5 Cs]

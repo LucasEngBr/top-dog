@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-labelledby="t">
+  <title id="t">Como o Top Dog #1 trata cada mensagem: start, brief, finish</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#121A33"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE7A3"/>
+      <stop offset="1" stop-color="#F5B83D"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#F5B83D"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="56" y="62" font-size="16" font-weight="700" letter-spacing="5" fill="#F5B83D">CADA MENSAGEM DO CLIENTE</text>
+    <text x="56" y="96" font-size="28" font-weight="800" fill="#F7F8FB">A IA pensa e escreve. O código decide a técnica e confere tudo.</text>
+
+    <!-- cliente -->
+    <g transform="translate(56 140)">
+      <rect width="170" height="150" rx="18" fill="#FFFFFF" fill-opacity=".05" stroke="#FFFFFF" stroke-opacity=".15"/>
+      <text x="85" y="44" font-size="15" font-weight="700" text-anchor="middle" fill="#B8C0D6">CLIENTE</text>
+      <rect x="18" y="62" width="134" height="56" rx="14" fill="#1F2A44"/>
+      <text x="85" y="86" font-size="14" text-anchor="middle" fill="#F7F8FB">"Achei caro…"</text>
+      <text x="85" y="106" font-size="12" text-anchor="middle" fill="#8D97B0">WhatsApp · site · chat</text>
+    </g>
+
+    <!-- etapas -->
+    <g transform="translate(276 140)">
+      <rect width="270" height="150" rx="18" fill="#FFFFFF" fill-opacity=".05" stroke="#F5B83D" stroke-opacity=".55"/>
+      <text x="24" y="40" font-size="13" font-weight="800" letter-spacing="3" fill="#F5B83D">1 · START</text>
+      <text x="24" y="70" font-size="18" font-weight="700" fill="#F7F8FB">Guardrails e memória</text>
+      <text x="24" y="98" font-size="14" fill="#B8C0D6">opt-out, pedido de humano,</text>
+      <text x="24" y="118" font-size="14" fill="#B8C0D6">caso sensível → para na hora</text>
+    </g>
+    <g transform="translate(596 140)">
+      <rect width="270" height="150" rx="18" fill="#FFFFFF" fill-opacity=".05" stroke="#F5B83D" stroke-opacity=".55"/>
+      <text x="24" y="40" font-size="13" font-weight="800" letter-spacing="3" fill="#F5B83D">2 · BRIEF</text>
+      <text x="24" y="70" font-size="18" font-weight="700" fill="#F7F8FB">Diagnóstico → técnica</text>
+      <text x="24" y="98" font-size="14" fill="#B8C0D6">objeção? indecisão? etapa?</text>
+      <text x="24" y="118" font-size="14" fill="#B8C0D6">+ trechos dos 10 livros</text>
+    </g>
+    <g transform="translate(916 140)">
+      <rect width="308" height="150" rx="18" fill="#FFFFFF" fill-opacity=".05" stroke="#F5B83D" stroke-opacity=".55"/>
+      <text x="24" y="40" font-size="13" font-weight="800" letter-spacing="3" fill="#F5B83D">3 · FINISH</text>
+      <text x="24" y="70" font-size="18" font-weight="700" fill="#F7F8FB">Validador da oferta</text>
+      <text x="24" y="98" font-size="14" fill="#B8C0D6">preço, desconto, teste grátis,</text>
+      <text x="24" y="118" font-size="14" fill="#B8C0D6">escassez, "sou humano" → bloqueia</text>
+    </g>
+
+    <path d="M232 215 H268" stroke="#F5B83D" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M552 215 H588" stroke="#F5B83D" stroke-width="3" marker-end="url(#arr)"/>
+    <path d="M872 215 H908" stroke="#F5B83D" stroke-width="3" marker-end="url(#arr)"/>
+
+    <text x="56" y="330" font-size="14" fill="#8D97B0">Fila para humanos: <tspan fill="#F7F8FB" font-weight="700">[PEDIDO]</tspan> pronto para fechar · <tspan fill="#F7F8FB" font-weight="700">[RETORNO]</tspan> prometeu resposta · <tspan fill="#F7F8FB" font-weight="700">[HANDOFF]</tspan> quer falar com pessoa</text>
+  </g>
+</svg>

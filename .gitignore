@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+.env
+data/
+# Texto dos livros (direitos autorais) — uso interno, não versionar
+knowledge/books/
+evals/reports/
+catalog/active_offer.json

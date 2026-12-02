@@ -1,0 +1,53 @@
+# Registro das obras-base (Documento Mestre §2). `file_prefix` casa com o início do nome do arquivo
+# em VENDEDOR_BOOKS_DIR. `skills` liga cada obra às habilidades que ela fundamenta (rastreabilidade).
+books:
+  - title: The JOLT Effect
+    author: Matthew Dixon e Ted McKenna
+    file_prefix: The JOLT Effect
+    language: en
+    skills: [jolt_decision, customer_success]
+  - title: A Venda Desafiadora
+    author: Matthew Dixon e Brent Adamson
+    file_prefix: A venda desafiadora
+    language: pt
+    skills: [commercial_teaching]
+  - title: SPIN Selling
+    author: Neil Rackham
+    file_prefix: SPIN Selling
+    language: en
+    skills: [spin_discovery, closing]
+  - title: Negocie como se sua vida dependesse disso
+    author: Chris Voss e Tahl Raz
+    file_prefix: Negocie como se sua vida
+    language: pt
+    skills: [negotiation]
+  - title: As Armas da Persuasão 2.0
+    author: Robert B. Cialdini
+    file_prefix: As armas da persuas
+    language: pt
+    skills: [ethical_influence]
+  - title: Os Segredos do Lobo
+    author: Jordan Belfort
+    file_prefix: Os Segredos do Lobo
+    language: pt
+    skills: [straight_line, closing]
+  - title: Objeções
+    author: Jeb Blount
+    file_prefix: Obje
+    language: pt
+    skills: [objection_handler]
+  - title: Prospecção Fanática
+    author: Jeb Blount
+    file_prefix: Prospec
+    language: pt
+    skills: [prospecting, follow_up]
+  - title: Receita Previsível
+    author: Aaron Ross e Marylou Tyler
+    file_prefix: Receita Previs
+    language: pt
+    skills: [prospecting, customer_success]
+  - title: Como Fazer Amigos e Influenciar Pessoas
+    author: Dale Carnegie
+    file_prefix: Como fazer amigos
+    language: pt
+    skills: [rapport, follow_up, customer_success]

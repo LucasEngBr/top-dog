@@ -1,0 +1,63 @@
+# Matriz de seleção de metodologia (Documento Mestre §3).
+# O seletor (src/vendedor/orchestrator/selector.py) escolhe a situação a partir
+# da análise da mensagem e aplica: principal + complementares + camadas sempre ativas.
+always_on: [rapport]
+
+situations:
+  prospecting:
+    primary: prospecting
+    complementary: [ethical_influence]
+    books: [Receita Previsível, Prospecção Fanática]
+  first_contact:
+    primary: rapport
+    complementary: [ethical_influence, spin_discovery]
+    books: [Como Fazer Amigos e Influenciar Pessoas, As Armas da Persuasão 2.0]
+  trust_building:
+    primary: rapport
+    complementary: [negotiation]
+    books: [Como Fazer Amigos e Influenciar Pessoas, Negocie como se sua vida dependesse disso]
+  discovery:
+    primary: spin_discovery
+    complementary: [negotiation]
+    books: [SPIN Selling, Negocie como se sua vida dependesse disso]
+  problem_unaware:
+    primary: commercial_teaching
+    complementary: [spin_discovery]
+    books: [A Venda Desafiadora, SPIN Selling]
+  presentation:
+    primary: straight_line
+    complementary: [spin_discovery, ethical_influence]
+    books: [Os Segredos do Lobo, SPIN Selling]
+  objection:
+    primary: objection_handler
+    complementary: [negotiation]
+    books: [Objeções, Negocie como se sua vida dependesse disso]
+  competitor_comparison:
+    primary: commercial_teaching
+    complementary: [ethical_influence, objection_handler]
+    books: [A Venda Desafiadora, As Armas da Persuasão 2.0]
+  negotiation:
+    primary: negotiation
+    complementary: [straight_line]
+    books: [Negocie como se sua vida dependesse disso, Os Segredos do Lobo]
+  indecision:
+    primary: jolt_decision
+    complementary: [negotiation]
+    books: [The JOLT Effect, Negocie como se sua vida dependesse disso]
+  closing:
+    primary: closing
+    complementary: [straight_line]
+    books: [SPIN Selling, Os Segredos do Lobo]
+  post_sale:
+    primary: customer_success
+    complementary: []
+    books: [Como Fazer Amigos e Influenciar Pessoas, Receita Previsível]
+  follow_up:
+    primary: follow_up
+    complementary: []
+    books: [Prospecção Fanática, Como Fazer Amigos e Influenciar Pessoas]
+  direct_question:
+    # Cliente só quer uma informação (preço, prazo). Responder direto; perguntar só se necessário.
+    primary: rapport
+    complementary: [straight_line]
+    books: [SPIN Selling]

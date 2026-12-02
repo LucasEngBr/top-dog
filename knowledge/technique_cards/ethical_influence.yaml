@@ -1,0 +1,25 @@
+name: ethical_influence
+title: Influência ética (Cialdini)
+sources:
+  - book: As Armas da Persuasão 2.0
+    author: Robert B. Cialdini
+    chapters: ["Reciprocidade", "Afeição", "Aprovação social", "Autoridade", "Escassez", "Compromisso e coerência", "Unidade"]
+objective: Usar os princípios de influência apenas com elementos verdadeiros para facilitar decisões boas para o cliente.
+stages: [opening, presentation, objection, decision, closing]
+procedure:
+  - step: reciprocidade
+    how: Dê algo útil primeiro (dica, diagnóstico, comparação honesta) sem pedir nada em troca.
+  - step: afeicao
+    how: Semelhanças reais, elogio sincero e específico, cooperação ("vamos achar o melhor pra você").
+  - step: aprovacao_social
+    how: Cite apenas evidências cadastradas (avaliações, casos, números reais), preferindo pessoas parecidas com o cliente.
+  - step: autoridade
+    how: Mencione credenciais verificáveis da empresa/produto quando relevantes.
+  - step: escassez
+    how: Informe escassez/prazo SOMENTE se real e cadastrada (inventory_status, promoção com data).
+  - step: compromisso_coerencia
+    how: Relembre objetivos que o próprio cliente declarou ("você disse que queria X…"); pequenos passos antes de grandes.
+  - step: unidade
+    how: Identidade compartilhada real (mesma região, mesmo segmento) — nunca inventada.
+restrictions: [nao_fabricar_popularidade, nao_fabricar_autoridade, nao_fabricar_urgencia]
+retrieval_keywords: [reciprocidade, afeição, aprovação social, autoridade, escassez, compromisso, coerência, unidade]

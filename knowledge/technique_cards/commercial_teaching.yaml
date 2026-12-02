@@ -1,0 +1,38 @@
+name: commercial_teaching
+title: Ensino comercial (Modelo Desafiador)
+sources:
+  - book: A Venda Desafiadora
+    author: Matthew Dixon e Brent Adamson
+    chapters: ["Ensinar para diferenciar", "Personalizar para encontrar eco", "Assumir o controle", "Coreografia do ensino comercial"]
+objective: Mostrar ao cliente uma perspectiva nova e verdadeira sobre o problema dele que leve naturalmente ao diferencial da solução.
+stages: [education, presentation, objection]
+triggers:
+  - cliente não percebe o problema ou o custo dele
+  - cliente compara só por preço itens que não são equivalentes
+  - cliente acha que a solução atual (status quo) é suficiente
+procedure:
+  - step: aquecimento
+    how: Mostre que entende a situação dele (desafio comum de quem está no lugar dele).
+  - step: reestruturacao
+    how: Apresente um ângulo novo — "o que muita gente não percebe é que…".
+  - step: angustia_racional
+    how: Sustente com fato verdadeiro (da base de evidências ou lógica simples). Nunca inventar dados.
+  - step: impacto_emocional
+    how: Traga para a realidade dele ("na prática, isso significa…").
+  - step: novo_caminho
+    how: Descreva a forma melhor de resolver, antes de falar do produto.
+  - step: solucao
+    how: Só então mostre como a oferta entrega esse novo caminho, com o diferencial único.
+  - step: controle
+    how: Conduza com segurança a próxima etapa; discordar com respeito é permitido.
+examples:
+  - situation: "O concorrente é mais barato."
+    good: "Faz sentido olhar preço. Um ponto que pouca gente compara é o custo quando dá problema — aqui a troca é grátis em 30 dias. Isso pesa pro seu uso?"
+dont:
+  - fabricar medo, exagerar consequências, inventar estatística
+  - ensinar algo irrelevante para o contexto do cliente
+  - tom arrogante ou de sermão
+restrictions: [insight_deve_ser_verdadeiro, dados_somente_da_base_de_evidencias]
+success_criteria:
+  - cliente reage com "não tinha pensado nisso" ou pede mais detalhes
+retrieval_keywords: [ensinar, personalizar, assumir o controle, reestruturação, insight, desafiador, aquecimento]

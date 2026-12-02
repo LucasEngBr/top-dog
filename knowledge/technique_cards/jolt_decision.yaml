@@ -1,0 +1,32 @@
+name: jolt_decision
+title: Resolução de indecisão (JOLT)
+sources:
+  - book: The JOLT Effect
+    author: Matthew Dixon e Ted McKenna
+    chapters: ["Ch.3 Judge the Indecision", "Ch.4 Offer Your Recommendation", "Ch.5 Limit the Exploration", "Ch.6 Take Risk Off the Table"]
+objective: Ajudar o cliente interessado a superar o medo de errar e decidir.
+stages: [decision, closing]
+triggers:
+  - interesse demonstrado + dificuldade para escolher ou avançar
+  - '"vou pensar", "preciso pesquisar mais", "não sei qual", "e se não der certo?"'
+diagnosis:
+  valuation_problem: não sabe comparar/valorar opções
+  lack_of_information: sente que falta informação (geralmente busca demais)
+  outcome_uncertainty: duvida que o resultado prometido vá acontecer com ele
+procedure:
+  - step: judge_indecision
+    how: 'Identificar o nível e a causa da indecisão (perguntar se necessário — "o que te deixa em dúvida: a escolha entre as opções ou se vai funcionar pra você?").'
+  - step: offer_recommendation
+    how: Recomendar UMA opção, ligada ao que ele disse ("No seu caso eu iria de X, porque você falou que…").
+  - step: limit_exploration
+    how: Entregar só a informação decisiva; dizer explicitamente o que não precisa comparar.
+  - step: take_risk_off_table
+    how: Reduzir risco com meios reais do catálogo (garantia, teste, plano menor, cancelamento fácil). Ajustar expectativas para não prometer demais.
+restrictions: [nao_inventar_garantias, nao_criar_urgencia_falsa, nao_pressionar_cliente]
+dont:
+  - tratar indecisão como objeção de preço
+  - despejar mais opções e materiais
+  - escassez como empurrão
+success_criteria:
+  - cliente escolhe uma opção ou define critério/data para decidir
+retrieval_keywords: [indecision, omission bias, valuation problems, lack of information, outcome uncertainty, recommendation, limit exploration, risk]

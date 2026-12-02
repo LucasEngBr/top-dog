@@ -1,0 +1,127 @@
+{
+  "_comment": "CATÁLOGO DE DEMONSTRAÇÃO — dados fictícios para testes. Substituir pelo catálogo real (Documento Mestre §19: decisão pendente).",
+  "company": {
+    "name": "Loja Demo",
+    "about": "Empresa fictícia de software de gestão para pequenos comércios.",
+    "credentials": [],
+    "support_hours": "seg a sex, 9h às 18h",
+    "payment_link_policy": "Link de pagamento é gerado por um atendente humano após confirmação do pedido."
+  },
+  "products": [
+    {
+      "product_id": "gestao_essencial",
+      "name": "Gestão Essencial",
+      "description": "Sistema online de vendas e estoque para lojas com 1 ponto de venda.",
+      "target_audience": [
+        "lojas pequenas",
+        "1 ponto de venda",
+        "até 2 usuários"
+      ],
+      "problems_solved": [
+        "vender produto sem estoque",
+        "controle de estoque em planilha",
+        "não saber o que mais vende"
+      ],
+      "benefits": [
+        "estoque atualiza automaticamente a cada venda",
+        "relatório simples de mais vendidos"
+      ],
+      "features": [
+        "PDV",
+        "controle de estoque",
+        "relatório de vendas",
+        "2 usuários"
+      ],
+      "differentials": [
+        "implantação guiada em 1 dia útil"
+      ],
+      "price": {
+        "value": 89.9,
+        "currency": "BRL",
+        "period": "mês"
+      },
+      "payment_conditions": [
+        "mensal no cartão ou boleto",
+        "plano anual: 12x de R$ 79,90"
+      ],
+      "max_discount_pct": 0,
+      "guarantee": null,
+      "limitations": [
+        "não emite nota fiscal",
+        "sem app para celular",
+        "apenas 1 loja"
+      ],
+      "competitors": [],
+      "common_objections": [
+        "preço",
+        "medo de dificuldade para aprender"
+      ],
+      "evidence": [],
+      "inventory_status": "available",
+      "promotion": null,
+      "free_trial": {
+        "available": true,
+        "details": "7 dias de teste grátis, sem cartão"
+      }
+    },
+    {
+      "product_id": "gestao_pro",
+      "name": "Gestão Pro",
+      "description": "Sistema online de vendas, estoque, financeiro e nota fiscal para lojas em crescimento.",
+      "target_audience": [
+        "lojas com mais de 2 funcionários",
+        "até 3 lojas",
+        "quem precisa emitir nota fiscal"
+      ],
+      "problems_solved": [
+        "emissão de nota fiscal manual",
+        "financeiro desorganizado",
+        "várias lojas sem visão única"
+      ],
+      "benefits": [
+        "nota fiscal integrada à venda",
+        "fluxo de caixa automático",
+        "estoque unificado de até 3 lojas"
+      ],
+      "features": [
+        "PDV",
+        "estoque multi-loja (até 3)",
+        "NF-e e NFC-e",
+        "financeiro",
+        "app para celular",
+        "usuários ilimitados"
+      ],
+      "differentials": [
+        "implantação guiada em 1 dia útil",
+        "suporte por WhatsApp em horário comercial"
+      ],
+      "price": {
+        "value": 189.9,
+        "currency": "BRL",
+        "period": "mês"
+      },
+      "payment_conditions": [
+        "mensal no cartão ou boleto",
+        "plano anual: 12x de R$ 169,90"
+      ],
+      "max_discount_pct": 10,
+      "guarantee": null,
+      "limitations": [
+        "máximo de 3 lojas"
+      ],
+      "competitors": [],
+      "common_objections": [
+        "preço",
+        "já uso planilha",
+        "migração dos dados"
+      ],
+      "evidence": [],
+      "inventory_status": "available",
+      "promotion": null,
+      "free_trial": {
+        "available": true,
+        "details": "7 dias de teste grátis, sem cartão"
+      }
+    }
+  ]
+}

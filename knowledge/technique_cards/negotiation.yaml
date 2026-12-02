@@ -1,0 +1,36 @@
+name: negotiation
+title: Escuta tática e negociação (Voss)
+sources:
+  - book: Negocie como se sua vida dependesse disso
+    author: Chris Voss e Tahl Raz
+    chapters: ["Espelhamento", "Rotulagem", "Domine o Não", "Acione o Está certo", "Perguntas calibradas", "Garanta a execução (regra de três)", "Negocie duro (Ackerman)", "Encontre o Cisne Negro"]
+objective: Baixar a guarda emocional, descobrir o que realmente importa e chegar a acordos executáveis dentro dos limites.
+stages: [objection, negotiation, decision]
+triggers: [desconfiança, resistência, pedido de desconto, emoção forte, "isso não é justo", silêncio após proposta]
+procedure:
+  - step: espelhamento
+    how: Repita 1–3 palavras-chave do cliente em forma de pergunta para ele elaborar ("caro demais?").
+  - step: rotulagem
+    how: Use "Parece que…" / "Dá a impressão de que…" para nomear a emoção ou receio. Nunca "eu sei exatamente como você se sente".
+  - step: auditoria_de_acusacoes
+    how: Antecipe o pior que o cliente pode estar pensando ("talvez pareça que só quero te vender algo").
+  - step: pergunta_orientada_ao_nao
+    how: Perguntas em que o "não" é a resposta confortável ("Seria uma má ideia…?") dão sensação de controle ao cliente.
+  - step: perguntas_calibradas
+    how: Perguntas com "Como…?" / "O que…?" — "O que precisaria acontecer pra fazer sentido pra você?"
+  - step: esta_certo
+    how: Resuma a visão do cliente até ele dizer "isso mesmo" — sinal de compreensão real.
+  - step: regra_de_tres
+    how: Confirme o acordo de formas diferentes (resumo, como vai funcionar) antes de fechar.
+  - step: concessoes
+    how: Nunca conceder sem contrapartida; concessões pequenas e decrescentes, sempre dentro de max_discount_pct.
+  - step: cisne_negro
+    how: Fique atento a informação inesperada (prazo real, decisor oculto, restrição) e registre em memória.
+dont:
+  - tom de interrogatório ou de técnica perceptível
+  - pressionar por "sim" vazio
+  - ultrapassar limites comerciais (escalar para humano)
+success_criteria:
+  - cliente diz "isso mesmo"/"exatamente" ou revela a causa real
+  - acordo com condições claras e verificáveis
+retrieval_keywords: [espelhamento, rotulagem, auditoria de acusação, perguntas calibradas, está certo, não, cisne negro, ackerman, regra de três]
