@@ -3,6 +3,8 @@ name = "vendedor"
 version = "0.1.0"
 description = "Projeto Vendedor — agente comercial de IA guiado por metodologia (SPIN, Voss, Blount, JOLT, Challenger, Cialdini, Carnegie, Belfort, Ross, Prospecção Fanática)."
 requires-python = ">=3.11"
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
 dependencies = [
     "pydantic>=2.7",
     "pyyaml>=6.0",

@@ -12,6 +12,7 @@
   <img alt="Testes" src="https://img.shields.io/badge/testes-41%20passando-F5B83D?style=flat-square">
   <img alt="Técnicas" src="https://img.shields.io/badge/fichas%20de%20t%C3%A9cnica-12-E5484D?style=flat-square">
   <img alt="Skill" src="https://img.shields.io/badge/skill-Claude%20Code%20%7C%20Codex-0E1424?style=flat-square">
+  <img alt="Licença" src="https://img.shields.io/badge/licen%C3%A7a-AGPL%20v3-1F2A44?style=flat-square">
 </p>
 
 ---
@@ -152,3 +153,9 @@ docs/                 SALES_BRAIN, SALES_POLICY, ARCHITECTURE, EVALUATION, DEVEL
 
 As fichas resumem, com palavras próprias, ideias das obras citadas acima; nenhum trecho dos livros é distribuído.
 Projeto independente, sem afiliação com os autores ou editoras. Arte (logo, banner e diagrama) feita em SVG para este projeto.
+
+## Licença
+
+[GNU AGPL v3](LICENSE). Use, estude, modifique e distribua à vontade. Se você distribuir uma versão modificada
+**ou oferecê-la como serviço pela rede**, o código dessa versão precisa ser aberto sob a mesma licença.
+Interesse em uso comercial fechado? Abra uma issue para conversar sobre licenciamento.
